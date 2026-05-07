@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+canvas {
+    background-color: #444;
+    border-left: 5px dashed #fff;
+    border-right: 5px dashed #fff;
+    box-shadow: 0 0 30px rgba(0,0,0,0.7);
+}
+
+#ui {
+    position: absolute;
+    top: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
